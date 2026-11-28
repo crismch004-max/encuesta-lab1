@@ -1,0 +1,91 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background: #f4f6f8;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+.app-header,
+.app-footer {
+  background: #1d3557;
+  color: #fff;
+  padding: 1rem 1.5rem;
+}
+.app-header h1 { margin: 0; font-size: 1.5rem; }
+.app-header p, .app-footer p { margin: 0.25rem 0 0; font-size: 0.9rem; opacity: 0.9; }
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #d9e0e6;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+.panel h2 { margin: 0 0 1rem; font-size: 1.25rem; color: #1d3557; }
+
+.form, .field { display: grid; gap: 0.35rem; }
+.form { gap: 1rem; }
+
+label { font-weight: 600; }
+.choice label { font-weight: 400; }
+
+input[type='text'], input[type='email'], select, textarea {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #9aa5b1;
+  border-radius: 6px;
+  font: inherit;
+}
+input:focus-visible, select:focus-visible, textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f4a261;
+  outline-offset: 1px;
+}
+
+small { color: #52606d; }
+
+.question-card {
+  border: 1px solid #d9e0e6;
+  border-radius: 8px;
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem 1rem;
+}
+.question-card legend { font-weight: 700; padding: 0 0.4rem; }
+.progress { margin: 0 0 0.5rem; font-size: 0.85rem; color: #52606d; }
+
+.choice { display: flex; align-items: center; gap: 0.5rem; padding: 0.15rem 0; }
+.choice input { cursor: pointer; }
+.choice label { cursor: pointer; }
+
+button {
+  justify-self: start;
+  padding: 0.55rem 1.1rem;
+  border: 0;
+  border-radius: 6px;
+  background: #1d3557;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+button:hover { background: #24477a; }
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
