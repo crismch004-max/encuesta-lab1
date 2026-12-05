@@ -1,4 +1,4 @@
-const TextAnswer = ({ questionId }) => {
+const TextAnswer = ({ questionId, value, onAnswer }) => {
   const inputId = `question-${questionId}-text`;
 
   return (
@@ -11,6 +11,8 @@ const TextAnswer = ({ questionId }) => {
         name={`question-${questionId}`}
         rows={4}
         placeholder="Escribe tu respuesta"
+        value={value}
+        onChange={(event) => onAnswer(questionId, event.target.value)}
       />
     </div>
   );
