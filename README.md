@@ -47,4 +47,4 @@ src/
 
 ## Uso de IA
 
-Declaración: se usó Claude (Anthropic) como asistente para generar y revisar el código de este laboratorio. El estudiante revisó, probó y es responsable del resultado final.
+Declaración: se usó Claude (Anthropic) como asistente para generar y revisar el código de este laboratorio. Se revisó, y probó el resultado final.
